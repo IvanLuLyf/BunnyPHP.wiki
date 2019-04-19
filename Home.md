@@ -13,4 +13,4 @@ BunnyPHP is a lightweight PHP MVC Framework.
 
 </div>
 
-English|[中文](HOME_CN.md)
+English|[中文](HOME_CN)
