@@ -13,4 +13,4 @@ BunnyPHP是一个轻量的PHP MVC框架.
 
 </div>
 
-[English](HOME.md)|中文
+[English](HOME)|中文
