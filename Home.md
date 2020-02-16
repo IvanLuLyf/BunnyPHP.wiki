@@ -1,6 +1,6 @@
 <div align="center">
 
-![BunnyPHP](https://raw.githubusercontent.com/IvanLuLyf/BunnyPHP/master/static/img/logo.png)
+![BunnyPHP](https://raw.githubusercontent.com/bunniescc/media/master/php.png)
 
 BunnyPHP is a lightweight PHP MVC Framework.
 
